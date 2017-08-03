@@ -34,6 +34,19 @@ credit. In our experience, everyone wins.
 
 ## Meet the Team!
 
+University at Buffalo
+- [David Dobmeier](https://github.com/daviddob)
+  - Project Lead
+- [David Schuster](https://github.com/Searay-330)
+  - Developer
+- [Adhish Chugh](https://github.com/adhishchugh)
+  - Developer
+- [Aditya Kishan](https://github.com/kishanankara)
+  - Developer
+- [Jesse Hartloff](https://github.com/hartloff)
+  - Faculty lead
+  
+Carnegie Mellon University
 - [Aatish Nayak](https://github.com/nayak16)
   - Project Lead
 - [Devansh Kukreja](https://github.com/devanshk)
